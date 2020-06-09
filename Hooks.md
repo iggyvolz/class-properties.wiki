@@ -33,10 +33,10 @@ Particular uses for this hook include:
 ## PreSet
 The PreSet operation runs before a `__set` operation on a particular property.  It will be passed the value of the property (either as the user set or from a previous PreSet hook), and may modify this value for the next hook.
 ```php
-<<Attribute>>
 use iggyvolz\ClassProperties\Hooks\PreSet;
 use iggyvolz\ClassProperties\ClassProperties;
 use iggyvolz\ClassProperties\Attributes\Property;
+<<Attribute>>
 class MyPreSetHook implements PreSet
 {
     public function runPreSetHook(ClassProperties $target, string $property, &$value):void

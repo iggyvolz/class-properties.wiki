@@ -10,7 +10,7 @@ class T extends ClassProperties
 }
 $x = new T();
 $x->foo = "bar";
-echo $x->foo; // echoes "bar"
+echo $x->foo; // bar
 ```
 
 This is (on its own) equivalent to making the property public.
@@ -33,7 +33,7 @@ $x = new T();
 echo $x->foo; // 0
 $x->incFoo();
 echo $x->foo; // 1
-// $x->foo--; // InvalidArgumentException
+$x->foo--; // throws an InvalidArgumentException
 ```
 
 Internal access to the property not going through `__set` will still be able to set the property as normal, however external write access to the property is not allowed.

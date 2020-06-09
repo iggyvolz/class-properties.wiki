@@ -1,4 +1,4 @@
-Class Properties is a PHP library which uses [PHP Attributes](https://wiki.php.net/rfc/attributes_v2) (polyfilled by [Virtual Attributes](https://github.com/iggyvolz/virtual-attributes) before PHP 8) to provide C#-like property support in PHP.  Instead of:
+Class Properties is a PHP library which uses [PHP Attributes](https://wiki.php.net/rfc/attributes_v2) (polyfilled by [Virtual Attributes](https://github.com/iggyvolz/virtual-attributes) for PHP 7) to provide C#-like property support in PHP.  Instead of:
 ```php
 class MyClass
 {
