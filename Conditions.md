@@ -187,7 +187,7 @@ class Foo extends ClassProperties
 ```
 
 ## Null conditions
-As a special case when used as an attribute, all conditions except `NotNull` will bypass the Check method if the value is null.  This allows for types which allow `null` as a type without needing to explicitly check for null on each type:
+As a special case when used as an attribute, all conditions will bypass the Check method if the value is null.  This allows for types which allow `null` as a type without needing to explicitly check for null on each type:
 ```php
 class Foo extends ClassProperties
 {
