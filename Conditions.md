@@ -199,3 +199,14 @@ class Foo extends ClassProperties
 }
 ```
 Otherwise, each condition would need to be contained in an `Any(new IsNull(), ...)` wrapper.
+
+## Implementation notes
+Classes which introspect conditions (for example, to transform them into a database query) need only handle the following classes:
+* EqualTo
+* Comparison
+* LengthComparison
+* All
+* Any
+* Matches
+
+All other conditions are subclasses of these six classes, and their functionality can be determined from the parent classes.
